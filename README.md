@@ -54,15 +54,17 @@ Enterprise Indian HRMS & Payroll SaaS built with React, Express, Prisma, Postgre
 
 ## Architecture
 
-\Frontend (React) -> API (Express) -> Workers (BullMQ) -> Redis & PostgreSQL -> Metrics / Jaeger
-\
+```
+Frontend (React) -> API (Express) -> Workers (BullMQ) -> Redis & PostgreSQL -> Metrics / Jaeger
+```
+
 *See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture details and diagrams.*
 
 ---
 
 ## Quick Start
 
-\\ash
+```bash
 # Start infrastructure (PostgreSQL & Redis)
 docker compose up -d
 
@@ -71,19 +73,22 @@ npm install
 
 # Start development servers
 npm run dev
-\
+```
+
 ---
 
 ## Deployment
 
 **Docker:**
-\\ash
+```bash
 docker compose up
-\
+```
+
 **Kubernetes:**
-\\ash
+```bash
 kubectl apply -f k8s/
-\
+```
+
 ---
 
 ## Roadmap
