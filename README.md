@@ -13,6 +13,16 @@ Enterprise Indian HRMS & Payroll SaaS built with React, Express, Prisma, Postgre
 
 ---
 
+## Screenshots
+
+### Operational Command Center
+![Operational Command Center](dashboard.png)
+
+### Analytics Overview
+![Analytics Overview](analytics.png)
+
+---
+
 ## Features
 
 **HR Core**
@@ -35,37 +45,25 @@ Enterprise Indian HRMS & Payroll SaaS built with React, Express, Prisma, Postgre
 - Tax Regimes
 
 **Enterprise**
-- BullMQ
-- Redis
-- OpenTelemetry
-- Prometheus
-- Kubernetes
+- BullMQ & Redis background job processing
+- OpenTelemetry, Prometheus & Jaeger observability
+- Kubernetes manifests & Docker Compose setup
 - Immutable Payroll Runs
-
----
-
-## Screenshots
-
-*(See \docs/screenshots/\)*
-- dashboard.png
-- payroll.png
-- statutory-compliance.png
-- operations-dashboard.png
 
 ---
 
 ## Architecture
 
-Frontend ? API ? Workers ? Redis ? PostgreSQL ? Metrics ? Jaeger
-
-*See \docs/ARCHITECTURE.md\ for Mermaid diagrams.*
+\Frontend (React) -> API (Express) -> Workers (BullMQ) -> Redis & PostgreSQL -> Metrics / Jaeger
+\
+*See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for architecture details and diagrams.*
 
 ---
 
 ## Quick Start
 
-\\\ash
-# Start infrastructure
+\\ash
+# Start infrastructure (PostgreSQL & Redis)
 docker compose up -d
 
 # Install dependencies
@@ -73,27 +71,24 @@ npm install
 
 # Start development servers
 npm run dev
-\\\
-
+\
 ---
 
 ## Deployment
 
 **Docker:**
-\\\ash
+\\ash
 docker compose up
-\\\
-
+\
 **Kubernetes:**
-\\\ash
+\\ash
 kubectl apply -f k8s/
-\\\
-
+\
 ---
 
 ## Roadmap
 
-**Phase 9:** Executive Analytics
-**Phase 10:** AI Insights
+- **Phase 9:** Executive Analytics
+- **Phase 10:** AI Insights
 
-*See \docs/ROADMAP.md\ for full details.*
+*See [docs/ROADMAP.md](docs/ROADMAP.md) for full details.*
